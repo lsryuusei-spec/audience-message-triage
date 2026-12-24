@@ -1,0 +1,32 @@
+id,group,phase,title,text,source,confirmed
+C01,衢州看台,开演时,衢州演唱会 412、413 区,部分观众喊退票，现场确有器材遮挡主舞台，喊退票也有歌手互动的语境。,https://www.ctdsb.net/c1476_202303/1693403.html,否
+C02,上海看台,散场后,上海演唱会承重柱遮挡,购票时未获充分提示，现场没能及时调座。事后观众要求退还票款，未接受统一的200元方案。,https://www.court.gov.cn/zixun/xiangqing/460771.html,否
+C03,上海验票,检票时,上海实名票状态冲突,持票人称本人刚到，闸机却显示半小时前已入场。,https://news.xinmin.cn/2024/08/01/32706269.html,否
+C04,海口声场,演出中,海口演唱会部分看台音量异常,后排有观众称听不清演唱和讲话，同区多人喊退票。,https://www.ctdsb.net/c1666_202308/1881971.html,否
+C05,南京接驳,散场时,南京音乐节接驳车延误,散场观众反映候车滞留，同时质疑工作人员先走。,https://m.voc.com.cn/xhn/news/202511/30868794.html,否
+C06,香港错票,开演前,Coldplay 香港站批量印票错误,Cityline 印制的部分门票资料出错，影响已购票观众。,https://www.info.gov.hk/gia/general/202503/22/P2025032200697.htm,是
+C07,香港阵容,开演前,香港音乐节三日票,三名嘉宾未能出席，含重点宣传的压轴嘉宾。外地观众取消行程并要求退款。,https://www.consumer.org.hk/sc/press-release/p-577-public-performance-complaints,否
+C08,香港欢送,开演前,香港歌迷见面会最高票档,活动前四天欢送环节宣传措辞改变，观众称联系主办方未获回复。,https://www.consumer.org.hk/sc/press-release/p-577-public-performance-complaints,否
+C09,香港音箱,散场后,香港中环演唱会观演质量,观众反映音箱遮挡视线、屏幕有坏点，购票时未见相关遮挡标记，诉求是日后改善。,https://www.consumer.org.hk/sc/press-release/p-577-public-performance-complaints,否
+C10,澳门儿童节,公告期,《宝宝贝多芬》7月18日14时30分场,该场照常举行，因天气未前往的观众亦在退票安排之内。,https://www.icm.gov.mo/cn/News/detail/23662,是
+C11,澳门儿童节,公告期,《宝宝贝多芬》取消场次的线上订单,指定场次因天气取消，购票渠道为享澳门售票网线上平台。,https://www.icm.gov.mo/cn/News/detail/23662,是
+C12,澳门儿童节,公告期,《宝宝贝多芬》取消场次的柜台订单,同一批取消场次，购票点现场交易。,https://www.icm.gov.mo/cn/News/detail/23662,是
+C13,澳门儿童节,公告期,亲子艺术体验营及工作坊,7月19日至20日部分活动涉及退款或更换场次。,https://www.icm.gov.mo/cn/News/detail/23662,是
+C14,澳门艺穗节,公告期,《兰桂楼》9月7日第一份通知,台风影响，原场次延期，新时间未定。,https://www.gcs.gov.mo/news/detail/zh-hant/N25IGND1JQ,是
+C15,澳门艺穗节,公告期,《兰桂楼》9月8日更新,新通知确定延期至9月9日18时，原票可用，也可办理退票。,https://www.gov.mo/zh-hant/news/1171518/,是
+C16,澳门艺穗节,公告期,《低人工梦工厂》两场取消,9月7日两场取消，网上与购票点的处理方式不同。,https://www.gcs.gov.mo/news/detail/zh-hant/N25IGND1JQ,是
+C17,澳门交通,散场前,澳门户外表演区12月11至12日轻轨,散场免费入闸仅限东亚运站和路氹东站，时段截至23时。,https://www.gov.mo/zh-hant/news/1288005/,是
+C18,澳门交通,散场前,澳门户外表演区散场专车,该两日离场时段有免费专车，另有公交改道措施。,https://www.gov.mo/zh-hant/news/1288005/,是
+C19,澳门艺术节,开演前,澳门艺术节《新龙门客栈》,主演伤病导致5月20日演出及5月17日延伸活动取消。,https://www.gov.mo/zh-hant/news/983984/,是
+C20,杭州阵容,开演前,杭州音乐节主推嘉宾缺席,消费者买了两张音乐节门票，临近演出收到主推嘉宾缺席通知，当时已过规则允许的退票期。,https://www.zj315.org/News/ArticleDetail.aspx?iIY2ISQvqOBvw1x5dn32fw=%3D,否
+C21,广州调座,开演前,广州演唱会换位争议,观众家属称试坐后仍受阻。主办方与家属对调座是否真正完成说法不一。,https://static.cdsb.com/micropub/Articles/202612/b9a2b383a77bfa148b540fcc856494d5.html,否
+H01,启德十二月,散场前,2025年12月6日至7日香港启德跨境交通,启德演唱会离场的跨境巴士须提前网购车票，现场不售票。,https://www.info.gov.hk/gia/general/202512/04/P2025120300545.htm,是
+H02,启德四月,散场时,2025年4月9日启德离场高峰,宋皇台道的士上落客区轮候人数较多，等候时间会较长，运输署建议改乘港铁。,https://www.info.gov.hk/gia/general/202504/09/P2025040900365.htm,是
+H03,澳门益隆,公告期,2024年5月30日澳门艺术节梦回益隆,天气原因取消当晚演出，退票安排稍后公布。,https://www.gov.mo/zh-hans/news/761364/,是
+H04,澳门京剧,公告期,2025年11月27日澳门京剧取消场次,京剧演出取消，线上平台订票可自动退款，柜台购票须在规定日期凭完整门票办理。,https://www.gov.mo/zh-hans/news/870912/,是
+H05,长沙错票,检票时,2024年4月12日长沙演唱会,有购票观众称开场前才得知买到错票，无法进入场馆。主办方称票证人信息不符无法入场。,https://www.nbd.com.cn/articles/2024-04-13/3326614.html,否
+T01,南京音响,演出中,2025年10月12日南京演唱会,演出过程中外放音响突然整体静音。,https://finance.sina.com.cn/wm/2025-10-13/doc-infttnsp3043470.shtml,否
+T02,杭州中断,演出中,2025年11月8日杭州演唱会,观众反映开场曲后设备发生故障，演出中断。,https://m.cnhubei.com/content/2025-11/09/content_19644156.html,否
+T03,苏州公交,散场前,2025年7月5日苏州体育中心,苏州体育中心出口提供免费公交接驳车，衔接地铁1号线、2号线、3号线和5号线。,https://guozw.suzhou.gov.cn/gzw/gzyw/202507/48a3ed824c9a47b1be855a995c81a49c.shtml,是
+T04,澳门杂技剧,公告期,2021年澳门《化‧蝶》,演出取消，持票人须联系原售票机构退票，澳门售票网与金光票务各自处理。,https://www.icm.gov.mo/fimm/musicOctober/gb/news/19832,是
+T05,澳门交响,公告期,2022年澳门国际音乐节,10月15日的《余隆与上海交响乐团》取消，观众可在11月30日之前通过电话或电邮联络澳门售票网查询退票。,https://www.icm.gov.mo/fimm/34/gb/news/20662,是
